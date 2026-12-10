@@ -1,3 +1,5 @@
+<img src="images/bannerfy.jpg" width="100%" alt="banner" />
+
 # Hi, I'm Furqan 👋
 
 BSc Computer Science student at SVKM Mithibai College.
