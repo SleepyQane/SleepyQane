@@ -1,7 +1,5 @@
 <img src="images/bannerfy.jpg" width="100%" alt="banner" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Hi+I'm+Furqan;BSc+CS+Student;Learning+by+building)](https://git.io/typing-svg)
-
 # Hi, I'm Furqan 👋
 
 BSc Computer Science student at SVKM Mithibai College.
@@ -10,6 +8,14 @@ BSc Computer Science student at SVKM Mithibai College.
 - Java (OOP, exceptions, packages)
 - Python for data analysis
 - Flutter / mobile app development
+  
+## 🧰 Tech I use
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ## 📂 Projects
 - **PackPal**: a trip hub with packing and expense-splitting features, built with Flutter
