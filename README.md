@@ -8,8 +8,7 @@ BSc Computer Science student at SVKM Mithibai College.
 - Flutter / mobile app development
 
 ## 📂 Projects
-- **TripKit**: a trip hub with packing and expense-splitting features, built with Flutter
-- **Java_ass**: Java practicals and assignments
+- **PackPal**: a trip hub with packing and expense-splitting features, built with Flutter
 
 ## 📫 Connect
 - LinkedIn: www.linkedin.com/in/shaikh-furqan-2642a3371
