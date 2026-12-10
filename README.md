@@ -17,6 +17,9 @@ BSc Computer Science student at SVKM Mithibai College.
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
+![Stats](https://github-readme-stats.vercel.app/api?username=SleepyQane&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SleepyQane&layout=compact&theme=tokyonight)
+
 ## 📂 Projects
 - **PackPal**: a trip hub with packing and expense-splitting features, built with Flutter
 
